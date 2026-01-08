@@ -1,0 +1,14 @@
+© DataStax, Inc.
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+http://www.apache.org/licenses/LICENSE-2.0
+
+Original project: java-driver - https://github.com/datastax/java-driver
+
+------------------------------------------------------------------
+Modifications made by EIS Group:
+- 3.11.0-e1 - Upgrade DSE java driver to 3.11 version be compatible with Astra DB
+- 3.11.0-e1 - Failures after cassandra node restart 
+
+https://github.com/eis-group-opensource/java-driver
